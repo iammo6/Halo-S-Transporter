@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api.php
+Disallow: /app.html
+Disallow: /data/
+Disallow: /check.php
